@@ -35,7 +35,7 @@ A powerful Python bot to automate your journey on the **Monami Network** — com
 1. **Clone the Repository**
 
 ```bash
-git clone https://github.com/DalleDai/Monami-Automation-BOT.git
+git clone https://github.com/DalleDaiHQ/Monami-Automation-BOT.git
 ```
 ```bash
 cd Monami-Automation-BOT
@@ -110,7 +110,7 @@ If this helped you save time or earn more points, support us:
 
 ## 📣 Shoutout
 
-Made with ❤️ by [CryptoDai3](https://t.me/cryptodai3) × [YetiDAO](https://t.me/YetiDAO)
+Made with ❤️ by [DalleDai](https://t.me/dalle_dai) × [YetiDAO](https://t.me/YetiDAO)
 Spread the love: ⭐ Star this repo & share it with the farming fam!
 
 ---
