@@ -110,7 +110,7 @@ If this helped you save time or earn more points, support us:
 
 ## 📣 Shoutout
 
-Made with ❤️ by [DalleDai](https://t.me/dalle_dai) × [YetiDAO](https://t.me/YetiDAO)
+Made with ❤️ by [DalleDai](https://t.me/DalleDai) × [YetiDAO](https://t.me/YetiDAO)
 Spread the love: ⭐ Star this repo & share it with the farming fam!
 
 ---
